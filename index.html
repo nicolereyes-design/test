@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Kissa — Coffee & Matcha</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,300;9..40,400;9..40,500&family=DM+Serif+Display:ital@0;1&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="header">
+    <div class="header-inner">
+      <a href="#" class="logo">kissa.</a>
+      <nav class="nav">
+        <a href="#products" data-i18n="nav.shop">Shop</a>
+        <a href="#about" data-i18n="nav.about">About</a>
+      </nav>
+      <div class="header-actions">
+        <button class="lang-toggle" id="langToggle">FR</button>
+        <button class="cart-btn" id="cartBtn">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M6 2L3 6v14a2 2 0 002 2h14a2 2 0 002-2V6l-3-4z"/>
+            <line x1="3" y1="6" x2="21" y2="6"/>
+            <path d="M16 10a4 4 0 01-8 0"/>
+          </svg>
+          <span class="cart-count" id="cartCount">0</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <section class="hero">
+    <div class="hero-content">
+      <p class="eyebrow" data-i18n="hero.eyebrow">Coffee &amp; Matcha</p>
+      <h1 data-i18n="hero.title">Slow down.<br>Savour the moment.</h1>
+      <p class="hero-sub" data-i18n="hero.sub">Sourced with care. Crafted for ritual.</p>
+      <a href="#products" class="btn" data-i18n="hero.cta">Explore the Collection</a>
+    </div>
+    <div class="hero-visual">
+      <div class="blob blob--coffee"></div>
+      <div class="blob blob--matcha"></div>
+    </div>
+  </section>
+
+  <section class="products" id="products">
+    <div class="section-inner">
+      <div class="products-header">
+        <h2 data-i18n="products.title">Our Selection</h2>
+        <div class="filters">
+          <button class="filter active" data-filter="all" data-i18n="filter.all">All</button>
+          <button class="filter" data-filter="coffee" data-i18n="filter.coffee">Coffee</button>
+          <button class="filter" data-filter="matcha" data-i18n="filter.matcha">Matcha</button>
+        </div>
+      </div>
+      <div class="product-grid" id="productGrid"></div>
+    </div>
+  </section>
+
+  <section class="about" id="about">
+    <div class="section-inner about-inner">
+      <div class="about-text">
+        <h2 data-i18n="about.title">The Art of the Cup</h2>
+        <p data-i18n="about.p1">We believe that the perfect cup is a moment of intentional pause — whether it's a bold espresso to start your morning or a ceremonial matcha to close your day.</p>
+        <p data-i18n="about.p2">Every product is sourced directly from small farms and producers who share our commitment to quality and sustainability.</p>
+      </div>
+      <div class="about-cards">
+        <div class="about-card about-card--coffee">
+          <span data-i18n="about.coffee">Coffee</span>
+          <p data-i18n="about.coffee.sub">Ethiopia · Colombia · Brazil</p>
+        </div>
+        <div class="about-card about-card--matcha">
+          <span data-i18n="about.matcha">Matcha</span>
+          <p data-i18n="about.matcha.sub">Uji · Nishio · Kyushu</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="footer-inner">
+      <span class="logo">kissa.</span>
+      <p data-i18n="footer.copy">© 2026 Kissa. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <div class="overlay" id="overlay"></div>
+  <aside class="cart-panel" id="cartPanel">
+    <div class="cart-header">
+      <h3 data-i18n="cart.title">Your Cart</h3>
+      <button class="close-btn" id="cartClose">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round">
+          <line x1="18" y1="6" x2="6" y2="18"/>
+          <line x1="6" y1="6" x2="18" y2="18"/>
+        </svg>
+      </button>
+    </div>
+    <div class="cart-items" id="cartItems"></div>
+    <div class="cart-footer" id="cartFooter" style="display:none">
+      <div class="cart-total">
+        <span data-i18n="cart.total">Total</span>
+        <span id="cartTotal">$0</span>
+      </div>
+      <button class="btn btn-full" data-i18n="cart.checkout">Checkout</button>
+      <p class="cart-note" data-i18n="cart.note">Free shipping over $50</p>
+    </div>
+    <div class="cart-empty" id="cartEmpty">
+      <p data-i18n="cart.empty">Your cart is empty.</p>
+    </div>
+  </aside>
+
+  <script src="script.js"></script>
+</body>
+</html>
